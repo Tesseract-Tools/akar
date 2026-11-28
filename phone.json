@@ -1,8 +1,8 @@
 {
-  "version": "0.19.2",
-  "apk": "https://akar.tesseractstudio.co/download/Akar-0.19.2.apk",
-  "size": 9147215,
-  "sha256": "c77ce77b574795d2a9ac2a460e4258dcaae6be8d7b1afe0b69adb5dbc99baf6f",
-  "notes": "Sheets follow your finger: drag a panel down by its bar or title to shrink it to just its title, drag again to close it, drag up to bring it back; a tap on the bar does the same. Undo and Redo are always on the view, for moving around, styles, scenes, hiding and showing, tags, sections and measurements.",
+  "version": "0.19.3",
+  "apk": "https://akar.tesseractstudio.co/download/Akar-0.19.3.apk",
+  "size": 9158863,
+  "sha256": "12a6ebffb4e65f96a06b48490a3d7c096e84cfd9bae4caa7452a80cf5ee5547d",
+  "notes": "Section cuts inside groups now show, as on the PC, so scenes that cut into a building look as they should. In Styles, Section cuts shows which plane cuts and lets you choose one; the Fog switch is gone. Tapping the tab of a shrunk panel brings it back up.",
   "published": "2026-11-28"
 }
