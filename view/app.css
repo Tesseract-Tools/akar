@@ -199,7 +199,9 @@ svg.i { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-widt
 
 /* ----- Home (0.19.1): the wordmark, Open a model, Developed by ----- */
 .home-head { padding: 18px 20px 10px; }
-.wordmark { height: 30px; width: auto; display: block; }
+.wordmark { height: 52px; width: auto; display: block; margin-left: -4px; }
+.alogo { display: block; height: 64px; width: auto; margin: 2px auto 6px; }
+.acard.acenter { align-items: center; text-align: center; gap: 4px; }
 .home-body { display: flex; flex-direction: column; gap: 14px; padding-bottom: calc(18px + var(--safe-b)); }
 .home-body .sec-head { margin: 8px 2px 0; }
 .home-body #recents .recent { margin-bottom: 10px; }

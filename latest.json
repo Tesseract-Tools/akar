@@ -1,8 +1,8 @@
 {
-    "version":  "0.19.0",
-    "url":  "https://akar.tesseractstudio.co/download/Akar-Setup-0.19.0.exe",
-    "size":  53877527,
-    "sha256":  "1154490081f5d44cc18315cc2902c9a36af05ea801547d07760787778c95104d",
-    "notes":  "Models in tabs: open several models in one window; Ctrl+N asks the units and starts a model in a new tab; a model double-clicked while Akar runs opens in a new tab. One Import (the file type decides; a DWG asks whether to make 3D from it or bring it in as a drawing) and one Export. Scene tabs and Model/sheet tabs sit above and below the view; less empty space around the view. Plotted PDFs carry the real fonts; font lists show each font in its own face. Section fill materials in collapsible collections. Round Corners and Fillet have their own icons; the pointer shows Orbit or Pan while the view is moved. The Environments panel is gone (Shadows sets the sun and sky). File types by their extensions.",
-    "published":  "2026-11-28"
+    "version":  "0.19.1",
+    "url":  "https://akar.tesseractstudio.co/download/Akar-Setup-0.19.1.exe",
+    "size":  53913531,
+    "sha256":  "2406295c46e537f2d456d81d31d4bf66f7c96ab5b433fabd0706820ba74cf9ce",
+    "notes":  "The new Akar logo on the splash screen and in Help \u003e About, and a new app icon for Akar, its .akr files and the desktop shortcut.",
+    "published":  "2026-11-30"
 }

@@ -1,8 +1,8 @@
 {
-  "version": "0.19.3",
-  "apk": "https://akar.tesseractstudio.co/download/Akar-0.19.3.apk",
-  "size": 9158863,
-  "sha256": "12a6ebffb4e65f96a06b48490a3d7c096e84cfd9bae4caa7452a80cf5ee5547d",
-  "notes": "Section cuts inside groups now show, as on the PC, so scenes that cut into a building look as they should. In Styles, Section cuts shows which plane cuts and lets you choose one; the Fog switch is gone. Tapping the tab of a shrunk panel brings it back up.",
-  "published": "2026-11-28"
+  "version": "0.19.4",
+  "apk": "https://akar.tesseractstudio.co/download/Akar-0.19.4.apk",
+  "size": 9484931,
+  "sha256": "c42f19f378a2f8452dd1e5e993f387fd419f1ae8e1aed1bffcb766b05ced77df",
+  "notes": "The new Akar logo: a new app icon on your home screen, and the new logo at the top of the app and in About.",
+  "published": "2026-11-30"
 }
