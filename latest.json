@@ -1,8 +1,8 @@
 {
-    "version":  "0.19.1",
-    "url":  "https://akar.tesseractstudio.co/download/Akar-Setup-0.19.1.exe",
-    "size":  53913531,
-    "sha256":  "2406295c46e537f2d456d81d31d4bf66f7c96ab5b433fabd0706820ba74cf9ce",
-    "notes":  "The new Akar logo on the splash screen and in Help \u003e About, and a new app icon for Akar, its .akr files and the desktop shortcut.",
+    "version":  "0.19.2",
+    "url":  "https://akar.tesseractstudio.co/download/Akar-Setup-0.19.2.exe",
+    "size":  53925819,
+    "sha256":  "50f551dcc7b8b67bdfde4df3c3f8aafe141359ac0cdbbff0857b6de67a232759",
+    "notes":  "Follow Me follows a curved wall\u0027s bottom line from the profile, and no longer freezes in a big model. Double-click a line to select the outline it\u0027s part of (lines only). Orbiting turns about the point under the pointer, so close-up work stays in view. Circles drawn touching lines (Tan, Tan, Radius) leave the lines straight. A tool\u0027s problem message now flashes in the status bar, and Round Corners says the largest offset that fits. The Welcome window\u0027s Close button works.",
     "published":  "2026-11-30"
 }
