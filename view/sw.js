@@ -1,6 +1,6 @@
 // Keeps the viewer on the phone so it opens without a connection, and takes models shared to it
 // (Android: Share > Akar, once added to the home screen).
-const VERSION = "akar-viewer-0.19.4";
+const VERSION = "akar-viewer-0.19.5";
 const SHELL = ["./", "index.html", "app.js", "worker.js", "app.css", "manifest.webmanifest", "icons/favicon.ico", "icons/icon-192.png", "brand/akar-logo.png", "brand/tesseract-logo.png"];
 
 self.addEventListener("install", (e) => {

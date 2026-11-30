@@ -1,8 +1,8 @@
 {
-    "version":  "0.19.2",
-    "url":  "https://akar.tesseractstudio.co/download/Akar-Setup-0.19.2.exe",
-    "size":  53925819,
-    "sha256":  "50f551dcc7b8b67bdfde4df3c3f8aafe141359ac0cdbbff0857b6de67a232759",
-    "notes":  "Follow Me follows a curved wall\u0027s bottom line from the profile, and no longer freezes in a big model. Double-click a line to select the outline it\u0027s part of (lines only). Orbiting turns about the point under the pointer, so close-up work stays in view. Circles drawn touching lines (Tan, Tan, Radius) leave the lines straight. A tool\u0027s problem message now flashes in the status bar, and Round Corners says the largest offset that fits. The Welcome window\u0027s Close button works.",
+    "version":  "0.19.3",
+    "url":  "https://akar.tesseractstudio.co/download/Akar-Setup-0.19.3.exe",
+    "size":  53922324,
+    "sha256":  "a9f376b449e9c4ec16cef7d9889c376c1b7fbb23f3c843363383581bfbd7482e",
+    "notes":  "In Realistic, zooming out no longer fades the ground away. Fog has been removed (its menu item, panel and settings). Glowing materials now show as lit in Photoreal daylight renders.",
     "published":  "2026-11-30"
 }
