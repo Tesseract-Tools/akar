@@ -1,8 +1,8 @@
 {
-    "version":  "0.19.3",
-    "url":  "https://akar.tesseractstudio.co/download/Akar-Setup-0.19.3.exe",
-    "size":  53922324,
-    "sha256":  "a9f376b449e9c4ec16cef7d9889c376c1b7fbb23f3c843363383581bfbd7482e",
-    "notes":  "In Realistic, zooming out no longer fades the ground away. Fog has been removed (its menu item, panel and settings). Glowing materials now show as lit in Photoreal daylight renders.",
-    "published":  "2026-11-30"
+    "version":  "0.19.4",
+    "url":  "https://akar.tesseractstudio.co/download/Akar-Setup-0.19.4.exe",
+    "size":  58233624,
+    "sha256":  "2bfbf769ca96ea4b7a5d413cd1f6fe71b1c7f8bc12d8830de063870dd931b52f",
+    "notes":  "Start-up plays the Akar logo animation twice (switch in Preferences, General); loading cards, Render, renderer download, animation export, update download and the Assistant show it too; autosave is quiet. Shadows: type a town in Place (or search the map online); latitude and longitude set the time zone; the zone\u0027s longitude range shows; a warning when the zone doesn\u0027t fit; True north with a dial. A Search box beside Lights (Shift+S) finds tools, settings, materials, components, scenes, tags, groups, sheets and help. Soften Edges changes live and shows 0 for edges that aren\u0027t soft, with edges inside groups. Eraser: Ctrl no longer softens. Axes tool: Default axes and Align to a face.",
+    "published":  "2026-12-01"
 }
