@@ -1,0 +1,83 @@
+# Saves each release file's download count once a day to the "stats" branch
+# (downloads.csv). It doesn't touch the site, which is published from main.
+name: Download counts
+
+on:
+  schedule:
+    - cron: "30 18 * * *"   # 18:30 UTC = midnight in India
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: download-counts
+  cancel-in-progress: false
+
+jobs:
+  count:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: stats
+
+      - name: Read the counts from GitHub Releases
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: |
+          python3 - <<'PY'
+          import csv, json, os, urllib.request, datetime as dt
+          from pathlib import Path
+
+          ist = dt.timezone(dt.timedelta(hours=5, minutes=30))
+          # The India day that has just ended (a run delayed past midnight still counts for it).
+          day = (dt.datetime.now(ist) - dt.timedelta(hours=12)).date().isoformat()
+
+          releases, page = [], 1
+          while True:
+              req = urllib.request.Request(
+                  f"https://api.github.com/repos/{os.environ['REPO']}/releases?per_page=100&page={page}",
+                  headers={"Authorization": f"Bearer {os.environ['GH_TOKEN']}",
+                           "Accept": "application/vnd.github+json"})
+              batch = json.load(urllib.request.urlopen(req))
+              if not batch:
+                  break
+              releases += batch
+              page += 1
+
+          path = Path("downloads.csv")
+          fields = ["day", "release", "file", "total", "that_day"]
+          rows = []
+          if path.exists() and path.stat().st_size:
+              rows = list(csv.DictReader(path.open(newline="")))
+          rows = [r for r in rows if r["day"] != day]   # a second run on the same day replaces it
+
+          for rel in releases:
+              if rel["draft"]:
+                  continue
+              for a in rel["assets"]:
+                  earlier = [r for r in rows if r["release"] == rel["tag_name"] and r["file"] == a["name"]]
+                  prev = int(earlier[-1]["total"]) if earlier else 0
+                  rows.append({"day": day, "release": rel["tag_name"], "file": a["name"],
+                               "total": a["download_count"], "that_day": a["download_count"] - prev})
+
+          rows.sort(key=lambda r: (r["day"], r["release"], r["file"]))
+          with path.open("w", newline="") as f:
+              w = csv.DictWriter(f, fieldnames=fields)
+              w.writeheader()
+              w.writerows(rows)
+          with open(os.environ["GITHUB_ENV"], "a") as env:
+              env.write(f"DAY={day}\n")
+          print(f"{day}: {sum(1 for r in rows if r['day'] == day)} files counted")
+          PY
+
+      - name: Save to the stats branch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add downloads.csv
+          if git diff --cached --quiet; then echo "No change"; exit 0; fi
+          git commit -q -m "Download counts for $DAY"
+          git push -q origin stats
