@@ -1,8 +1,8 @@
 {
-    "version":  "0.22.0",
-    "url":  "https://github.com/Tesseract-Tools/akar/releases/download/win-0.22.0/Akar-Setup-0.22.0.exe",
-    "size":  58312642,
-    "sha256":  "0890b7a0d37a1ad198c831c75fb8fbd2cdd4408ffb3a588752389ecf2cc3be8d",
-    "notes":  "New: File, Save for Phones makes a lighter copy of a big model for Akar on phones, with smaller pictures, simpler plants and decor, and without what no scene shows. On phones: the logo animation as Akar opens and while models, pictures and PDFs load, and a Look in Spam hint when deleting an account.",
+    "version":  "0.22.1",
+    "url":  "https://github.com/Tesseract-Tools/akar/releases/download/win-0.22.1/Akar-Setup-0.22.1.exe",
+    "size":  58320965,
+    "sha256":  "585294066e27024d8924d6844c8de97e4d4c72f8c354292f22d42ca395d55662",
+    "notes":  "Fixed, from the testers\u0027 videos: Akar no longer stops responding when you paint or select very detailed surfaces such as cushions and poufs; a light pasted under a ceiling keeps its way up; pasting into another tab keeps a copied component as it was, even when that model already has one of the same name; and a Tape Measure guide made from another guide stays on its plane and snaps to objects, and typing 3x or /3 after placing it makes several.",
     "published":  "2026-12-02"
 }
