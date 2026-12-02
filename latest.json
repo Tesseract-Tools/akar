@@ -1,8 +1,8 @@
 {
-    "version":  "0.21.0",
-    "url":  "https://github.com/Tesseract-Tools/akar/releases/download/win-0.21.0/Akar-Setup-0.21.0.exe",
-    "size":  58291535,
-    "sha256":  "24f91b0c72e22b4e7854961ca14f2db40f9b8e764328c7ade4c2fb4debd4d963",
-    "notes":  "New in the Help menu: Account. Change your name, see which PCs you use, sign out on this PC or on every PC, see what Tesseract keeps about you, and delete your account. If Akar closes unexpectedly, it asks at the next start whether to send a crash report (what failed in Akar\u0027s code, never your model or file names); the Account window can set it to always or never send. Accounts that agreed to an earlier draft of the Terms of Use see the published version once. The setup now asks you to accept the Terms of Use.",
+    "version":  "0.21.1",
+    "url":  "https://github.com/Tesseract-Tools/akar/releases/download/win-0.21.1/Akar-Setup-0.21.1.exe",
+    "size":  58293446,
+    "sha256":  "8b957eead83539ff450e5043fa08fab64af8f7c8e23933951392aa02dde37d5b",
+    "notes":  "Signing in is by email code only: the Continue with Google button is gone. Help › About lists the open-source parts Akar uses and their licences. The Terms of Use and Privacy Policy version 1.1 (in force from 17 December 2026) are shown once at start. The Account window now counts your PCs and phones together, as Akar for phones signs in with the same Tesseract account.",
     "published":  "2026-12-02"
 }

@@ -269,3 +269,55 @@ a.pbtn, a.sbtn { text-decoration: none; }
 .undo-pill .ib:disabled { opacity: 0.35; }
 .undo-sep { width: 1px; height: 22px; background: var(--line); }
 .stage.measuring .undo-pill { top: 74px; }
+
+/* ----- 0.21.1: the Tesseract account (signing in, About › Account, delete, the Terms card) ----- */
+.signin { background: #fff; overflow-y: auto; }
+.si-page { flex: 1; display: flex; flex-direction: column; padding: 28px 24px calc(22px + var(--safe-b)); max-width: 460px; width: 100%; margin: 0 auto; min-height: 100%; user-select: text; -webkit-user-select: text; }
+.si-top { display: flex; justify-content: center; margin: 22px 0 34px; }
+.si-logo { height: 38px; width: auto; display: block; }
+.si-title { font-size: 22px; font-weight: 600; margin: 0; letter-spacing: -0.2px; }
+.si-sub { font-size: 14.5px; line-height: 1.5; color: #4a4f57; margin: 8px 0 0; }
+.si-label { font-size: 13px; color: var(--muted); margin: 24px 0 6px; display: block; }
+.si-input { height: 48px; border: 1px solid #c9cdce; border-radius: 10px; background: #fff; padding: 0 14px; font: inherit; font-size: 16px; width: 100%; outline: none; }
+.si-input:focus { border-color: #d7261e; box-shadow: 0 0 0 1px #d7261e; }
+.si-input.small { height: 38px; width: 200px; font-size: 15px; }
+.si-page .pbtn { margin-top: 16px; }
+.si-note { font-size: 13px; line-height: 1.45; color: #4a4f57; margin-top: 10px; }
+.si-note.bad { color: #a3170f; }
+.si-small { font-size: 13px; color: #4a4f57; margin: 6px 0 0; }
+.si-grow { flex: 1; min-height: 24px; }
+.si-foot { font-size: 12.5px; line-height: 1.5; color: var(--muted); text-align: center; margin: 0; }
+.si-page a, .big-body a { color: var(--acc-deep); }
+.si-back { align-self: flex-start; color: var(--acc-deep); text-decoration: none; font-size: 14px; margin-bottom: 18px; }
+.si-sub .linkish, .si-small .linkish, .acct-links .linkish, .acct-name .linkish { color: var(--acc-deep); text-decoration: none; font-weight: 600; }
+.si-tick { display: flex; gap: 10px; align-items: flex-start; margin-top: 20px; font-size: 14.5px; line-height: 1.45; }
+.si-tick input { width: 20px; height: 20px; margin: 1px 0 0; accent-color: var(--acc); flex: none; }
+.si-buttons { display: flex; gap: 10px; margin-top: 6px; }
+.si-buttons > * { flex: 1; }
+.si-buttons .pbtn { flex: 1.3; }
+.code6 { display: flex; gap: 8px; margin-top: 22px; }
+.gap6 { width: 8px; flex: none; }
+.box6 { width: 44px; height: 54px; border: 1px solid #c9cdce; border-radius: 8px; background: #fff; text-align: center; font: inherit; font-size: 24px; font-weight: 600; padding: 0; outline: none; caret-color: transparent; min-width: 0; }
+.box6:focus { border-color: #d7261e; box-shadow: 0 0 0 1px #d7261e; }
+.code6.wrong .box6 { border-color: #b51d16; box-shadow: 0 0 0 1px #b51d16; }
+.pbtn.danger { background: #a3170f; }
+.linkish.danger { color: #a3170f; text-decoration: none; font-weight: 600; }
+.acct-row { display: flex; align-items: center; gap: 12px; width: 100%; text-align: left; background: #fff; border: 1px solid var(--line); border-radius: 18px; padding: 12px 14px; }
+.avatar { width: 40px; height: 40px; border-radius: 20px; background: var(--acc); color: #fff; font-weight: 600; font-size: 17px; display: inline-flex; align-items: center; justify-content: center; flex: none; }
+.avatar.big { width: 52px; height: 52px; border-radius: 26px; font-size: 22px; }
+.acct-who { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px; }
+.acct-who b { font-size: 16px; }
+.acct-go { color: var(--acc-deep); font-weight: 600; font-size: 14px; display: inline-flex; align-items: center; gap: 2px; }
+.acct-head { display: flex; gap: 14px; align-items: center; background: #fff; border: 1px solid var(--line); border-radius: 18px; padding: 14px 16px; }
+.acct-name { display: flex; align-items: center; gap: 10px; font-size: 17px; flex-wrap: wrap; }
+.acct-edit { display: inline-flex; gap: 10px; align-items: center; }
+.acct-grid { display: grid; grid-template-columns: 110px 1fr; row-gap: 12px; column-gap: 8px; background: #fff; border: 1px solid var(--line); border-radius: 18px; padding: 14px 16px; font-size: 14.5px; align-items: baseline; }
+.acct-grid .linkish { color: var(--acc-deep); text-decoration: none; font-weight: 600; }
+.acct-links { font-size: 14px; line-height: 2; text-align: center; }
+.acct-del { text-align: center; padding: 4px 0 8px; }
+.acct-data { white-space: pre-wrap; font-family: inherit; font-size: 13px; line-height: 1.5; background: #fff; border: 1px solid var(--line); border-radius: 14px; padding: 12px 14px; margin: 0; user-select: text; -webkit-user-select: text; }
+.tess-mark { font-size: 11.5px; font-weight: 600; letter-spacing: 0.2em; }
+.tess-bar { width: 26px; height: 3px; background: var(--acc); margin: -6px 0 0; }
+.offline-note { display: block; width: 100%; margin: 0 0 10px; height: 34px; border-radius: 17px; border: 1px solid #e8b04a; background: #fff4e0; font-size: 12.5px; color: #3d4243; }
+.afoot a { color: var(--acc-deep); }
+.afoot .linkish { color: var(--acc-deep); text-decoration: none; }

@@ -1,8 +1,8 @@
 {
-  "version": "0.19.5",
-  "apk": "https://github.com/Tesseract-Tools/akar/releases/download/android-0.19.5/Akar-0.19.5.apk",
-  "size": 9485151,
-  "sha256": "5f03406f652ae153405056860c3da614e80fd71bfd0fa6b27a116e2fa7e50af0",
-  "notes": "In Realistic, zooming out no longer fades the ground away. Fog is no longer shown. The Recent count is right when the list is empty.",
-  "published": "2026-11-30"
+  "version": "0.21.1",
+  "apk": "https://github.com/Tesseract-Tools/akar/releases/download/android-0.21.1/Akar-0.21.1.apk",
+  "size": 9495043,
+  "sha256": "22bffe78916da7b9935fbab999d8223a949fdadb5c219260d35b8934ee14b018",
+  "notes": "Akar for phones now signs in with your Tesseract account, as on the PC: your email, then the 6-digit code we send. Only the first sign-in needs the internet. About › Account shows your name, plan and devices, signs out here or everywhere, shows what Tesseract keeps about you, and deletes your account. The Privacy Policy and Terms of Use are linked from home and About.",
+  "published": "2026-12-02"
 }
