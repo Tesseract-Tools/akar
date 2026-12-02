@@ -1,3 +1,11 @@
 day,release,file,total,that_day
 2026-12-01,android-0.19.5,Akar-0.19.5.apk,2,2
 2026-12-01,win-0.19.4,Akar-Setup-0.19.4.exe,0,0
+2026-12-02,android-0.19.5,Akar-0.19.5.apk,4,2
+2026-12-02,android-0.21.1,Akar-0.21.1.apk,5,5
+2026-12-02,android-0.22.0,Akar-0.22.0.apk,1,1
+2026-12-02,win-0.19.4,Akar-Setup-0.19.4.exe,3,3
+2026-12-02,win-0.20.1,Akar-Setup-0.20.1.exe,2,2
+2026-12-02,win-0.21.0,Akar-Setup-0.21.0.exe,3,3
+2026-12-02,win-0.21.1,Akar-Setup-0.21.1.exe,2,2
+2026-12-02,win-0.22.0,Akar-Setup-0.22.0.exe,3,3
