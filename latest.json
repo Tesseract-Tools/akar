@@ -1,8 +1,8 @@
 {
-    "version":  "0.20.1",
-    "url":  "https://github.com/Tesseract-Tools/akar/releases/download/win-0.20.1/Akar-Setup-0.20.1.exe",
-    "size":  58262599,
-    "sha256":  "4fbae25b502d4c281c7473cb92158f0b34000e17f27c598df0e865c7e3e72b8d",
-    "notes":  "Akar now asks you to sign in with a Tesseract account the first time it opens: type your email, then the 6-digit code we send. Only that first sign-in needs the internet. Also fixed, from the testers\u0027 videos: erasing a line joins the faces on either side, drawing over an edge splits the faces it crosses, Scale\u0027s grips show over the model, copies snap to the original, Push/Pull takes its depth from snapped points, bands can be stretched with Move (with Hidden Geometry on), copying groups is quicker, the Round Corners bar is no longer hidden, Texture is on the right-click menu of every textured face, turning snaps to 90 degrees in Texture Position, on sheets and for lights, and hidden lines shown with K can be snapped to. The logo animation plays once.",
+    "version":  "0.21.0",
+    "url":  "https://github.com/Tesseract-Tools/akar/releases/download/win-0.21.0/Akar-Setup-0.21.0.exe",
+    "size":  58291535,
+    "sha256":  "24f91b0c72e22b4e7854961ca14f2db40f9b8e764328c7ade4c2fb4debd4d963",
+    "notes":  "New in the Help menu: Account. Change your name, see which PCs you use, sign out on this PC or on every PC, see what Tesseract keeps about you, and delete your account. If Akar closes unexpectedly, it asks at the next start whether to send a crash report (what failed in Akar\u0027s code, never your model or file names); the Account window can set it to always or never send. Accounts that agreed to an earlier draft of the Terms of Use see the published version once. The setup now asks you to accept the Terms of Use.",
     "published":  "2026-12-02"
 }

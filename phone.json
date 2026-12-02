@@ -1,6 +1,6 @@
 {
   "version": "0.19.5",
-  "apk": "https://akar.tesseractstudio.co/download/Akar-0.19.5.apk",
+  "apk": "https://github.com/Tesseract-Tools/akar/releases/download/android-0.19.5/Akar-0.19.5.apk",
   "size": 9485151,
   "sha256": "5f03406f652ae153405056860c3da614e80fd71bfd0fa6b27a116e2fa7e50af0",
   "notes": "In Realistic, zooming out no longer fades the ground away. Fog is no longer shown. The Recent count is right when the list is empty.",
