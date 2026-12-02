@@ -1,8 +1,8 @@
 {
-    "version":  "0.21.1",
-    "url":  "https://github.com/Tesseract-Tools/akar/releases/download/win-0.21.1/Akar-Setup-0.21.1.exe",
-    "size":  58293446,
-    "sha256":  "8b957eead83539ff450e5043fa08fab64af8f7c8e23933951392aa02dde37d5b",
-    "notes":  "Signing in is by email code only: the Continue with Google button is gone. Help › About lists the open-source parts Akar uses and their licences. The Terms of Use and Privacy Policy version 1.1 (in force from 17 December 2026) are shown once at start. The Account window now counts your PCs and phones together, as Akar for phones signs in with the same Tesseract account.",
+    "version":  "0.22.0",
+    "url":  "https://github.com/Tesseract-Tools/akar/releases/download/win-0.22.0/Akar-Setup-0.22.0.exe",
+    "size":  58312642,
+    "sha256":  "0890b7a0d37a1ad198c831c75fb8fbd2cdd4408ffb3a588752389ecf2cc3be8d",
+    "notes":  "New: File, Save for Phones makes a lighter copy of a big model for Akar on phones, with smaller pictures, simpler plants and decor, and without what no scene shows. On phones: the logo animation as Akar opens and while models, pictures and PDFs load, and a Look in Spam hint when deleting an account.",
     "published":  "2026-12-02"
 }

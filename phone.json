@@ -1,8 +1,8 @@
 {
-  "version": "0.21.1",
-  "apk": "https://github.com/Tesseract-Tools/akar/releases/download/android-0.21.1/Akar-0.21.1.apk",
-  "size": 9495043,
-  "sha256": "22bffe78916da7b9935fbab999d8223a949fdadb5c219260d35b8934ee14b018",
-  "notes": "Akar for phones now signs in with your Tesseract account, as on the PC: your email, then the 6-digit code we send. Only the first sign-in needs the internet. About › Account shows your name, plan and devices, signs out here or everywhere, shows what Tesseract keeps about you, and deletes your account. The Privacy Policy and Terms of Use are linked from home and About.",
+  "version": "0.22.0",
+  "apk": "https://github.com/Tesseract-Tools/akar/releases/download/android-0.22.0/Akar-0.22.0.apk",
+  "size": 10061548,
+  "sha256": "5a77788036710ac631e51978e45fd5b6462c8a76d3bb2a3db77f13805cdb0bd5",
+  "notes": "Akar opens with its logo animation, which also plays while models, pictures and PDFs load. When you delete your account, Akar now reminds you to look in spam for the code and can send it again. A model too big for the phone now points you to File › Save for Phones on the PC, which makes a lighter copy.",
   "published": "2026-12-02"
 }
