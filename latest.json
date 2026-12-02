@@ -1,8 +1,8 @@
 {
-    "version":  "0.19.4",
-    "url":  "https://akar.tesseractstudio.co/download/Akar-Setup-0.19.4.exe",
-    "size":  58233624,
-    "sha256":  "2bfbf769ca96ea4b7a5d413cd1f6fe71b1c7f8bc12d8830de063870dd931b52f",
-    "notes":  "Start-up plays the Akar logo animation twice (switch in Preferences, General); loading cards, Render, renderer download, animation export, update download and the Assistant show it too; autosave is quiet. Shadows: type a town in Place (or search the map online); latitude and longitude set the time zone; the zone\u0027s longitude range shows; a warning when the zone doesn\u0027t fit; True north with a dial. A Search box beside Lights (Shift+S) finds tools, settings, materials, components, scenes, tags, groups, sheets and help. Soften Edges changes live and shows 0 for edges that aren\u0027t soft, with edges inside groups. Eraser: Ctrl no longer softens. Axes tool: Default axes and Align to a face.",
-    "published":  "2026-12-01"
+    "version":  "0.20.1",
+    "url":  "https://github.com/Tesseract-Tools/akar/releases/download/win-0.20.1/Akar-Setup-0.20.1.exe",
+    "size":  58262599,
+    "sha256":  "4fbae25b502d4c281c7473cb92158f0b34000e17f27c598df0e865c7e3e72b8d",
+    "notes":  "Akar now asks you to sign in with a Tesseract account the first time it opens: type your email, then the 6-digit code we send. Only that first sign-in needs the internet. Also fixed, from the testers\u0027 videos: erasing a line joins the faces on either side, drawing over an edge splits the faces it crosses, Scale\u0027s grips show over the model, copies snap to the original, Push/Pull takes its depth from snapped points, bands can be stretched with Move (with Hidden Geometry on), copying groups is quicker, the Round Corners bar is no longer hidden, Texture is on the right-click menu of every textured face, turning snaps to 90 degrees in Texture Position, on sheets and for lights, and hidden lines shown with K can be snapped to. The logo animation plays once.",
+    "published":  "2026-12-02"
 }
