@@ -1,8 +1,8 @@
 {
-    "version":  "0.22.1",
-    "url":  "https://github.com/Tesseract-Tools/akar/releases/download/win-0.22.1/Akar-Setup-0.22.1.exe",
-    "size":  58320965,
-    "sha256":  "585294066e27024d8924d6844c8de97e4d4c72f8c354292f22d42ca395d55662",
-    "notes":  "Fixed, from the testers\u0027 videos: Akar no longer stops responding when you paint or select very detailed surfaces such as cushions and poufs; a light pasted under a ceiling keeps its way up; pasting into another tab keeps a copied component as it was, even when that model already has one of the same name; and a Tape Measure guide made from another guide stays on its plane and snaps to objects, and typing 3x or /3 after placing it makes several.",
-    "published":  "2026-12-02"
+    "version":  "0.22.2",
+    "url":  "https://github.com/Tesseract-Tools/akar/releases/download/win-0.22.2/Akar-Setup-0.22.2.exe",
+    "size":  65747338,
+    "sha256":  "392bd45642022450a154a7b2c3818485980fb56cbdad1a89c842a6273b6e0f08",
+    "notes":  "Akar is quicker on big models: the view is drawn only when something in it changes (before, it was drawn about 60 times a second even when nothing moved, which held up clicks and typing); autosave waits for a pause and only saves again what changed; changes and Undo in very detailed groups and in models with many scenes are faster; and tools and panels no longer pause the first time they open. Akar\u0027s log now notes any moment the window stops answering, so you can send it to us. With an API key, the Assistant now uses the effort you chose.",
+    "published":  "2026-12-04"
 }
