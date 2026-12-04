@@ -1,8 +1,8 @@
 {
-    "version":  "0.22.2",
-    "url":  "https://github.com/Tesseract-Tools/akar/releases/download/win-0.22.2/Akar-Setup-0.22.2.exe",
-    "size":  65747338,
-    "sha256":  "392bd45642022450a154a7b2c3818485980fb56cbdad1a89c842a6273b6e0f08",
-    "notes":  "Akar is quicker on big models: the view is drawn only when something in it changes (before, it was drawn about 60 times a second even when nothing moved, which held up clicks and typing); autosave waits for a pause and only saves again what changed; changes and Undo in very detailed groups and in models with many scenes are faster; and tools and panels no longer pause the first time they open. Akar\u0027s log now notes any moment the window stops answering, so you can send it to us. With an API key, the Assistant now uses the effort you chose.",
-    "published":  "2026-12-04"
+  "version": "0.22.3",
+  "url": "https://github.com/Tesseract-Tools/akar/releases/download/win-0.22.3/Akar-Setup-0.22.3.exe",
+  "size": 65748792,
+  "sha256": "e1a38315b8713b6ed31a170317beeaa25da495a451f62248cf6e3ae79a74e769",
+  "notes": "Each glowing material now has its own glow strength, from 0 to 1000 percent (100 is as before): in Edit Material under Kind: Glowing, and in Entity Info for a glowing face. It makes the light brighter or dimmer in the view and quick renders, with a stronger or softer glow round it, and its light in photoreal renders.",
+  "published": "2026-12-04"
 }
