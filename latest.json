@@ -1,8 +1,8 @@
 {
-  "version": "0.22.3",
-  "url": "https://github.com/Tesseract-Tools/akar/releases/download/win-0.22.3/Akar-Setup-0.22.3.exe",
-  "size": 65748792,
-  "sha256": "e1a38315b8713b6ed31a170317beeaa25da495a451f62248cf6e3ae79a74e769",
-  "notes": "Each glowing material now has its own glow strength, from 0 to 1000 percent (100 is as before): in Edit Material under Kind: Glowing, and in Entity Info for a glowing face. It makes the light brighter or dimmer in the view and quick renders, with a stronger or softer glow round it, and its light in photoreal renders.",
-  "published": "2026-12-04"
+    "version":  "0.22.4",
+    "url":  "https://github.com/Tesseract-Tools/akar/releases/download/win-0.22.4/Akar-Setup-0.22.4.exe",
+    "size":  65756822,
+    "sha256":  "20fc20382f2d9be201af653bfb3e1f63e37e31e0da60837c6f3e94d7cb9ca11f",
+    "notes":  "A glowing material with a picture, such as a TV screen, now keeps its picture. In the view and quick renders it is lit from within, with no glow round its edges. In photoreal renders it gives off the colours of its own picture, as bright as a screen at 100 percent; raise its Glow strength for a lamp shade.",
+    "published":  "2026-12-05"
 }
