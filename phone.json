@@ -1,8 +1,8 @@
 {
-  "version": "0.23.0",
-  "apk": "https://github.com/Tesseract-Tools/akar/releases/download/android-0.23.0/Akar-0.23.0.apk",
-  "size": 10203288,
-  "sha256": "ae3793d30c71eac0e7976e165d43288d11b8468d16d50d8b7814d035f2579c4c",
-  "notes": "Glowing materials glow only in the Realistic styles, at their own glow strength, and a glowing picture such as a TV screen is lit from within. Water shows a rippled texture in the other styles and looks like real water in the Realistic styles.",
+  "version": "0.23.1",
+  "apk": "https://github.com/Tesseract-Tools/akar/releases/download/android-0.23.1/Akar-0.23.1.apk",
+  "size": 10216596,
+  "sha256": "999e31618d3608acfcd2c89742e7b4ee17b38b7926151d10ac36a12878e57793",
+  "notes": "A model too big for the phone in 3D opens as its scenes, sheets and renders, as pictures from the PC (saved with Save for Phones), and you can measure true distances on them. Once a model is open, Akar stays sideways, with its tools down the left and right, and a scene always fits the screen.",
   "published": "2026-12-06"
 }
