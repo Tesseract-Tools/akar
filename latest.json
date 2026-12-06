@@ -1,8 +1,8 @@
 {
-    "version": "0.23.1",
-    "url": "https://github.com/Tesseract-Tools/akar/releases/download/win-0.23.1/Akar-Setup-0.23.1.exe",
-    "size": 65901671,
-    "sha256": "154dc69d2fb3c2d04501203175ee719469d982221470b7488ab4d9d38bf0ea7b",
-    "notes": "Save for Phones adds each scene and sheet as a picture, so a phone that cannot open a big model in 3D shows them instead and measures true distances on them. Photoreal renders: a glow that is only a look no longer lights the room.",
+    "version": "0.23.2",
+    "url": "https://github.com/Tesseract-Tools/akar/releases/download/win-0.23.2/Akar-Setup-0.23.2.exe",
+    "size": 65909457,
+    "sha256": "bc0b749e35af8379a0a8edaa79e0b5003003c3a17ee84bb333b049264c85560e",
+    "notes": "In photoreal renders a glowing picture that glows like a screen now follows the exposure, so a TV shows its picture by day or night.",
     "published": "2026-12-06"
 }
