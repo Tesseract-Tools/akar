@@ -1,8 +1,8 @@
 {
-    "version": "0.23.0",
-    "url": "https://github.com/Tesseract-Tools/akar/releases/download/win-0.23.0/Akar-Setup-0.23.0.exe",
-    "size": 65899540,
-    "sha256": "6dc6fe430857e3411c52fffa5dd8ca0c5a27e30effb650962e06cea173679a6d",
-    "notes": "Glowing materials glow in the Realistic styles and quick renders. A glowing picture glows like a screen or a lamp. In photoreal renders glow is a look unless Also lights the room is ticked. Water shows a texture in the other styles. The Assistant offers Opus, Sonnet and Haiku.",
+    "version": "0.23.1",
+    "url": "https://github.com/Tesseract-Tools/akar/releases/download/win-0.23.1/Akar-Setup-0.23.1.exe",
+    "size": 65901671,
+    "sha256": "154dc69d2fb3c2d04501203175ee719469d982221470b7488ab4d9d38bf0ea7b",
+    "notes": "Save for Phones adds each scene and sheet as a picture, so a phone that cannot open a big model in 3D shows them instead and measures true distances on them. Photoreal renders: a glow that is only a look no longer lights the room.",
     "published": "2026-12-06"
 }
