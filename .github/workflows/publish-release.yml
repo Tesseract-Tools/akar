@@ -1,0 +1,169 @@
+# Publishes an Akar release without a browser (Surya, 6 Dec 2026, decision 9 of the 0.23.0 plan):
+# the setup (or the Android app) is pushed to a temporary branch of this repo, holding only that
+# file; this job checks its size and SHA-256, makes the GitHub release (win-<version> marked
+# Latest, or android-<version>), updates latest.json (or phone.json) and the version text on the
+# page, commits that to main and deletes the temporary branch. Started by Claude with
+#   gh workflow run publish-release.yml -R Tesseract-Tools/akar -f platform=windows -f version=0.23.0 \
+#     -f branch=tmp-0230 -f file=Akar-Setup-0.23.0.exe -f size=… -f sha256=… -f notes="…"
+# only on Surya's word. No keys are kept anywhere: it uses the job's own token.
+name: Publish release
+
+on:
+  workflow_dispatch:
+    inputs:
+      platform:
+        description: "windows or android"
+        required: true
+        type: choice
+        options: [windows, android]
+      version:
+        description: "The version, e.g. 0.23.0"
+        required: true
+      branch:
+        description: "The temporary branch holding the file (deleted afterwards)"
+        required: true
+      file:
+        description: "The file's name in that branch (Akar-Setup-0.23.0.exe or Akar-0.23.0.apk)"
+        required: true
+      size:
+        description: "Its size in bytes, as built"
+        required: true
+      sha256:
+        description: "Its SHA-256, as built"
+        required: true
+      notes:
+        description: "What's new (the release, latest.json / phone.json)"
+        required: true
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: publish-release
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      REPO: ${{ github.repository }}
+      PLATFORM: ${{ inputs.platform }}
+      VERSION: ${{ inputs.version }}
+      BRANCH: ${{ inputs.branch }}
+      FILE: ${{ inputs.file }}
+      SIZE: ${{ inputs.size }}
+      SHA256: ${{ inputs.sha256 }}
+      NOTES: ${{ inputs.notes }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+
+      - name: Check the inputs
+        run: |
+          set -euo pipefail
+          [[ "$VERSION" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]] || { echo "Not a version: $VERSION"; exit 1; }
+          [[ "$BRANCH" =~ ^tmp-[A-Za-z0-9._-]+$ ]] || { echo "The branch must be a temporary one (tmp-…): $BRANCH"; exit 1; }
+          if [ "$PLATFORM" = windows ]; then want="Akar-Setup-$VERSION.exe"; else want="Akar-$VERSION.apk"; fi
+          [ "$FILE" = "$want" ] || { echo "Expected $want, got $FILE"; exit 1; }
+          [[ "$SIZE" =~ ^[0-9]+$ ]] || { echo "Not a size: $SIZE"; exit 1; }
+          [[ "$SHA256" =~ ^[0-9a-fA-F]{64}$ ]] || { echo "Not a SHA-256: $SHA256"; exit 1; }
+          tag="win-$VERSION"; [ "$PLATFORM" = android ] && tag="android-$VERSION"
+          if gh api "repos/$REPO/releases/tags/$tag" >/dev/null 2>&1; then echo "Release $tag is already there"; exit 1; fi
+          echo "TAG=$tag" >> "$GITHUB_ENV"
+
+      - name: Take the file from the temporary branch and check it
+        run: |
+          set -euo pipefail
+          git fetch --depth 1 origin "refs/heads/$BRANCH:refs/remotes/origin/$BRANCH"
+          mkdir -p "$RUNNER_TEMP/release"
+          git show "origin/$BRANCH:$FILE" > "$RUNNER_TEMP/release/$FILE"
+          got_size=$(stat -c %s "$RUNNER_TEMP/release/$FILE")
+          got_sha=$(sha256sum "$RUNNER_TEMP/release/$FILE" | cut -d' ' -f1)
+          echo "size $got_size, sha256 $got_sha"
+          [ "$got_size" = "$SIZE" ] || { echo "The size doesn't match ($got_size, expected $SIZE)"; exit 1; }
+          [ "${got_sha,,}" = "${SHA256,,}" ] || { echo "The SHA-256 doesn't match"; exit 1; }
+
+      - name: Make the release
+        run: |
+          set -euo pipefail
+          if [ "$PLATFORM" = windows ]; then
+            title="Akar $VERSION for Windows"; latest="--latest"
+          else
+            title="Akar $VERSION for Android"; latest="--latest=false"
+          fi
+          gh release create "$TAG" "$RUNNER_TEMP/release/$FILE" -R "$REPO" --target main --title "$title" --notes "$NOTES" $latest
+          # Check what GitHub keeps matches.
+          url="https://github.com/$REPO/releases/download/$TAG/$FILE"
+          curl -sSfL -o "$RUNNER_TEMP/check.bin" "$url"
+          [ "$(sha256sum "$RUNNER_TEMP/check.bin" | cut -d' ' -f1)" = "${SHA256,,}" ] || { echo "The released file doesn't match"; exit 1; }
+          echo "URL=$url" >> "$GITHUB_ENV"
+
+      - name: Update latest.json or phone.json, and the page
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import json, os, re, datetime as dt
+          from pathlib import Path
+
+          platform, version, url = os.environ["PLATFORM"], os.environ["VERSION"], os.environ["URL"]
+          size, sha, notes = int(os.environ["SIZE"]), os.environ["SHA256"].lower(), os.environ["NOTES"]
+          today = dt.datetime.now(dt.timezone(dt.timedelta(hours=5, minutes=30))).date().isoformat()
+          page = Path("index.html")
+          html = page.read_text(encoding="utf-8")
+          mb = f"{round(size / 1_000_000)} MB"
+
+          if platform == "windows":
+              path = Path("latest.json")
+              old = json.loads(path.read_text(encoding="utf-8-sig"))["version"]
+              data = {"version": version, "url": url, "size": size, "sha256": sha, "notes": notes, "published": today}
+              path.write_text(json.dumps(data, indent=4, ensure_ascii=False) + "\n", encoding="utf-8")
+              for a, b in [
+                  (f"win-{old}/Akar-Setup-{old}.exe", f"win-{version}/Akar-Setup-{version}.exe"),
+                  (f"Download Akar-Setup-{old}.exe", f"Download Akar-Setup-{version}.exe"),
+                  (f"Akar {old} for Windows", f"Akar {version} for Windows"),
+                  (f"<b>Akar {old}</b>", f"<b>Akar {version}</b>"),
+              ]:
+                  if a not in html:
+                      raise SystemExit(f"The page has no '{a}'")
+                  html = html.replace(a, b)
+              html, n = re.subn(rf"Free · {re.escape(old)} · \d+ MB ·", f"Free · {version} · {mb} ·", html)
+              if n == 0:
+                  raise SystemExit("The page has no 'Free · version · size' line")
+              html = re.sub(r'(<span class="small" style="color:#b8bdbd">)\d+ MB( · installs for you alone)', rf"\g<1>{mb}\g<2>", html)
+          else:
+              path = Path("phone.json")
+              old = json.loads(path.read_text(encoding="utf-8-sig"))["version"]
+              data = {"version": version, "apk": url, "size": size, "sha256": sha, "notes": notes, "published": today}
+              path.write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+              for a, b in [
+                  (f"android-{old}/Akar-{old}.apk", f"android-{version}/Akar-{version}.apk"),
+                  (f"Akar {old} for phones", f"Akar {version} for phones"),
+              ]:
+                  if a not in html:
+                      raise SystemExit(f"The page has no '{a}'")
+                  html = html.replace(a, b)
+              html = re.sub(r"Android app \d+ MB", f"Android app {mb}", html)
+          page.write_text(html, encoding="utf-8")
+          print(f"{path}: {old} -> {version}")
+          PY
+          git diff --stat
+
+      - name: Commit to main
+        run: |
+          set -euo pipefail
+          git -c user.name="Surya Vallala" -c user.email="vallalasurya@gmail.com" commit -am "Akar $VERSION ($PLATFORM) on the page
+
+          Published by the Publish release job (release $TAG).
+
+          Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>"
+          git push origin HEAD:main
+          # (ask Pages to build the site again, in case a push by this job's token doesn't)
+          gh api -X POST "repos/$REPO/pages/builds" >/dev/null 2>&1 || echo "Pages wasn't asked to build (it builds on the push)"
+
+      - name: Delete the temporary branch
+        if: success()
+        run: git push origin --delete "$BRANCH"
