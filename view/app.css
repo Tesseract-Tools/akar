@@ -178,12 +178,46 @@ svg.i { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-widt
 .sheet-actions .sbtn { height: 42px; box-shadow: 0 2px 8px #00000026; border: 0; font-size: 14px; }
 .sheet-actions .sbtn.on { background: var(--acc); color: #fff; }
 
-/* ----- Turned sideways: the view on its own, with a few controls over it ----- */
+/* ----- Turned sideways (0.23.1, Surya: "the app stays in landscape once a model is open, toolbars on
+   the left and right"): the tabs down the left, the view's buttons down the right, panels from the left ----- */
+.side-only { display: none !important; }
 @media (orientation: landscape) and (max-height: 520px) {
-  #model.immersive .topbar, #model.immersive .tabs { display: none; }
+  #model.immersive .topbar { display: none; }
   #model.immersive .float-back { display: flex; }
-  #model.immersive .panel { max-height: 88%; left: auto; width: min(440px, 60%); right: 12px; border-radius: 18px 18px 0 0; }
+  .mscreen.immersive { flex-direction: row; padding-top: 0; }
+  .mscreen.immersive .tabs { order: -1; flex-direction: column; justify-content: center; gap: 2px; width: calc(78px + env(safe-area-inset-left, 0px)); height: auto;
+    padding: 4px 0 0 env(safe-area-inset-left, 0px); border-top: 0; border-right: 1px solid var(--line); }
+  .mscreen.immersive .tabs button { width: 78px; height: 56px; flex: none; font-size: 11px; }
+  .mscreen.immersive .tabs button .pill { width: 50px; height: 28px; }
+  .mscreen.immersive .side-only { display: flex !important; }
+  .mscreen.immersive .fabs { right: calc(10px + env(safe-area-inset-right, 0px)); top: 10px; gap: 9px; }
+  .mscreen.immersive .fabs .fab { width: 42px; height: 42px; }
+  .mscreen.immersive .float-back { top: 10px; left: 10px; }
+  .mscreen.immersive .status-chip { top: 56px; left: 10px; }
+  .mscreen.immersive .undo-pill { top: 94px; left: 10px; }
+  .mscreen.immersive .stage.measuring .undo-pill { top: 74px; }
+  .mscreen.immersive .strip { right: calc(64px + env(safe-area-inset-right, 0px)); bottom: 8px; }
+  .mscreen.immersive .banner { left: 64px; right: 70px; top: 10px; }
+  .mscreen.immersive .panel { left: 0; right: auto; top: 0; bottom: 0; width: min(400px, 58%); max-height: none; border-radius: 0 18px 18px 0; transform: translateX(0); box-shadow: 6px 0 24px #00000026; }
+  .mscreen.immersive .panel.away { transform: translateX(-105%); }
+  .mscreen.immersive .mtools { left: 10px; right: calc(64px + env(safe-area-inset-right, 0px)); top: 8px; }
 }
+
+/* ----- Picture mode (0.23.1): a model too big for 3D, as the PC's pictures ----- */
+#pview { position: absolute; inset: 0; width: 100%; height: 100%; display: block; touch-action: none; }
+.pictures .stage { background: #e9ebee; }
+.pictures .mtools .mt-text { flex: 1; min-width: 0; display: flex; flex-direction: column; padding: 0 8px; font-size: 14px; line-height: 1.25; }
+.pictures .mtools .mt-text .sm { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.pictures .stage.measuring .float-back, .pictures .stage.measuring .status-chip { display: none; }
+
+/* ----- Turn the phone (a browser, which can't turn itself) ----- */
+.turn { position: absolute; inset: 0; z-index: 30; background: #f4f5f7f2; display: flex; align-items: center; justify-content: center; }
+.turn-box { width: min(300px, 82vw); text-align: center; }
+.turn-box .what { font-size: 17px; font-weight: 600; margin: 14px 0 6px; }
+.turn-phone { display: inline-flex; color: var(--acc); animation: turnphone 2.4s ease-in-out infinite; }
+.turn-phone svg.i { width: 54px; height: 54px; stroke-width: 1.5; }
+@keyframes turnphone { 0%, 25% { transform: rotate(0); } 50%, 80% { transform: rotate(-90deg); } 100% { transform: rotate(0); } }
+@media (prefers-reduced-motion: reduce) { .turn-phone { animation: none; transform: rotate(-90deg); } }
 .float-back { display: none; position: absolute; left: 12px; top: 12px; z-index: 4; gap: 8px; align-items: center; }
 .float-back .fab { width: 40px; height: 40px; }
 .float-back .name { height: 36px; border-radius: 18px; background: #ffffffee; padding: 0 14px; display: flex; align-items: center; font-size: 13.5px; font-weight: 600; box-shadow: 0 2px 8px #0000002a; max-width: 50vw; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
@@ -331,3 +365,5 @@ a.pbtn, a.sbtn { text-decoration: none; }
 .start-word { width: 104px; height: auto; display: block; margin-top: 2px; }
 .start-by { font-size: 12px; color: var(--muted); letter-spacing: 0.04em; margin-top: 10px; }
 .start-tess { width: 132px; height: auto; display: block; margin-top: -10px; }
+.pictures .status-chip { display: none; }
+.askhow { max-width: 560px; }
