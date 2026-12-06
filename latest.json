@@ -1,8 +1,8 @@
 {
-    "version":  "0.22.4",
-    "url":  "https://github.com/Tesseract-Tools/akar/releases/download/win-0.22.4/Akar-Setup-0.22.4.exe",
-    "size":  65756822,
-    "sha256":  "20fc20382f2d9be201af653bfb3e1f63e37e31e0da60837c6f3e94d7cb9ca11f",
-    "notes":  "A glowing material with a picture, such as a TV screen, now keeps its picture. In the view and quick renders it is lit from within, with no glow round its edges. In photoreal renders it gives off the colours of its own picture, as bright as a screen at 100 percent; raise its Glow strength for a lamp shade.",
-    "published":  "2026-12-05"
+    "version": "0.23.0",
+    "url": "https://github.com/Tesseract-Tools/akar/releases/download/win-0.23.0/Akar-Setup-0.23.0.exe",
+    "size": 65899540,
+    "sha256": "6dc6fe430857e3411c52fffa5dd8ca0c5a27e30effb650962e06cea173679a6d",
+    "notes": "Glowing materials glow in the Realistic styles and quick renders. A glowing picture glows like a screen or a lamp. In photoreal renders glow is a look unless Also lights the room is ticked. Water shows a texture in the other styles. The Assistant offers Opus, Sonnet and Haiku.",
+    "published": "2026-12-06"
 }
