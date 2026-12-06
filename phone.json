@@ -1,8 +1,8 @@
 {
-  "version": "0.22.0",
-  "apk": "https://github.com/Tesseract-Tools/akar/releases/download/android-0.22.0/Akar-0.22.0.apk",
-  "size": 10061548,
-  "sha256": "5a77788036710ac631e51978e45fd5b6462c8a76d3bb2a3db77f13805cdb0bd5",
-  "notes": "Akar opens with its logo animation, which also plays while models, pictures and PDFs load. When you delete your account, Akar now reminds you to look in spam for the code and can send it again. A model too big for the phone now points you to File › Save for Phones on the PC, which makes a lighter copy.",
-  "published": "2026-12-02"
+  "version": "0.23.0",
+  "apk": "https://github.com/Tesseract-Tools/akar/releases/download/android-0.23.0/Akar-0.23.0.apk",
+  "size": 10203288,
+  "sha256": "ae3793d30c71eac0e7976e165d43288d11b8468d16d50d8b7814d035f2579c4c",
+  "notes": "Glowing materials glow only in the Realistic styles, at their own glow strength, and a glowing picture such as a TV screen is lit from within. Water shows a rippled texture in the other styles and looks like real water in the Realistic styles.",
+  "published": "2026-12-06"
 }
