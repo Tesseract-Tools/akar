@@ -1,8 +1,8 @@
 {
-    "version": "0.23.2",
-    "url": "https://github.com/Tesseract-Tools/akar/releases/download/win-0.23.2/Akar-Setup-0.23.2.exe",
-    "size": 65909457,
-    "sha256": "bc0b749e35af8379a0a8edaa79e0b5003003c3a17ee84bb333b049264c85560e",
-    "notes": "In photoreal renders a glowing picture that glows like a screen now follows the exposure, so a TV shows its picture by day or night.",
-    "published": "2026-12-06"
+    "version": "0.23.4",
+    "url": "https://github.com/Tesseract-Tools/akar/releases/download/win-0.23.4/Akar-Setup-0.23.4.exe",
+    "size": 65945693,
+    "sha256": "c4f64cb04f95c2656a63fea5eed27166dac4296c59a4ed50423fcf999fcc5c9e",
+    "notes": "A section saved in a scene now cuts the photoreal render as it cuts the view: what the section cuts away is left out, and the cut is filled as the view fills it. Lines between two flat faces always show, so Push/Pull works on a flat face beside a rounded corner. Erasing the line between two nearly flat faces asks whether to make them flat and join them. Akar looks for a newer version once a day and offers it in a card.",
+    "published": "2026-12-08"
 }
