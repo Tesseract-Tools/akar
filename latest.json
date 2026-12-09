@@ -1,8 +1,8 @@
 {
-    "version": "0.23.4",
-    "url": "https://github.com/Tesseract-Tools/akar/releases/download/win-0.23.4/Akar-Setup-0.23.4.exe",
-    "size": 65945693,
-    "sha256": "c4f64cb04f95c2656a63fea5eed27166dac4296c59a4ed50423fcf999fcc5c9e",
-    "notes": "A section saved in a scene now cuts the photoreal render as it cuts the view: what the section cuts away is left out, and the cut is filled as the view fills it. Lines between two flat faces always show, so Push/Pull works on a flat face beside a rounded corner. Erasing the line between two nearly flat faces asks whether to make them flat and join them. Akar looks for a newer version once a day and offers it in a card.",
-    "published": "2026-12-08"
+    "version": "0.24.0",
+    "url": "https://github.com/Tesseract-Tools/akar/releases/download/win-0.24.0/Akar-Setup-0.24.0.exe",
+    "size": 65995199,
+    "sha256": "28fba6ebbf692bf60a14548bcd2e75a969255cf1bdf2b1f48ddde87e166fafea",
+    "notes": "Scene tabs can be dragged into a new order, Add Scene on a tab's menu puts the new scene beside it, and two scenes can't share a name. Every section plane shows a faint grid you can click to pick it, and its right-click menu has Sectional View in Perspective. Box selection takes smooth objects. Inside a group, lights and section planes outside it are hidden with the rest of the model (faded when it's shown), and only what's in the group is picked. Explode works on several groups at once. Render scenes lets you tick the scenes to render in one go. File Explorer shows a picture of each model saved from now on, in the preview pane and as its thumbnail (outside OneDrive folders, where OneDrive's own thumbnails take over).",
+    "published": "2026-12-09"
 }
