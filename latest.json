@@ -1,8 +1,8 @@
 {
-    "version": "0.24.0",
-    "url": "https://github.com/Tesseract-Tools/akar/releases/download/win-0.24.0/Akar-Setup-0.24.0.exe",
-    "size": 65995199,
-    "sha256": "28fba6ebbf692bf60a14548bcd2e75a969255cf1bdf2b1f48ddde87e166fafea",
-    "notes": "Scene tabs can be dragged into a new order, Add Scene on a tab's menu puts the new scene beside it, and two scenes can't share a name. Every section plane shows a faint grid you can click to pick it, and its right-click menu has Sectional View in Perspective. Box selection takes smooth objects. Inside a group, lights and section planes outside it are hidden with the rest of the model (faded when it's shown), and only what's in the group is picked. Explode works on several groups at once. Render scenes lets you tick the scenes to render in one go. File Explorer shows a picture of each model saved from now on, in the preview pane and as its thumbnail (outside OneDrive folders, where OneDrive's own thumbnails take over).",
+    "version": "0.24.1",
+    "url": "https://github.com/Tesseract-Tools/akar/releases/download/win-0.24.1/Akar-Setup-0.24.1.exe",
+    "size": 66034994,
+    "sha256": "5f342271db43b53786371bce39b39a8f0e1cfd197b7ae4adefe0932cabe098a4",
+    "notes": "Zooming with the wheel goes through walls: it stops an inch short of the surface under the pointer and the next step goes an inch past it, and zooming out does the same with a surface behind you. Ctrl + wheel zooms three times faster, Alt + wheel three times slower. Guides, dimensions and text drawn inside a group or component now belong to it: they can be picked while it's open, move and copy with it, and show in every copy of a component. Imported CAD arcs and circles take the Circle tool's number of sides.",
     "published": "2026-12-09"
 }
