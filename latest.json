@@ -1,8 +1,8 @@
 {
-    "version": "0.24.1",
-    "url": "https://github.com/Tesseract-Tools/akar/releases/download/win-0.24.1/Akar-Setup-0.24.1.exe",
-    "size": 66034994,
-    "sha256": "5f342271db43b53786371bce39b39a8f0e1cfd197b7ae4adefe0932cabe098a4",
-    "notes": "Zooming with the wheel goes through walls: it stops an inch short of the surface under the pointer and the next step goes an inch past it, and zooming out does the same with a surface behind you. Ctrl + wheel zooms three times faster, Alt + wheel three times slower. Guides, dimensions and text drawn inside a group or component now belong to it: they can be picked while it's open, move and copy with it, and show in every copy of a component. Imported CAD arcs and circles take the Circle tool's number of sides.",
-    "published": "2026-12-09"
+    "version": "0.25.0",
+    "url": "https://github.com/Tesseract-Tools/akar/releases/download/win-0.25.0/Akar-Setup-0.25.0.exe",
+    "size": 66075083,
+    "sha256": "245991418ec7a92e077d251933a541c2e57d9e722cf729dda581db19da418c00",
+    "notes": "Coloured, illustrative icons on every toolbar, panel and menu.",
+    "published": "2026-12-11"
 }
