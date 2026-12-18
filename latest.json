@@ -1,8 +1,8 @@
 {
-    "version": "0.25.0",
-    "url": "https://github.com/Tesseract-Tools/akar/releases/download/win-0.25.0/Akar-Setup-0.25.0.exe",
-    "size": 66075083,
-    "sha256": "245991418ec7a92e077d251933a541c2e57d9e722cf729dda581db19da418c00",
-    "notes": "Coloured, illustrative icons on every toolbar, panel and menu.",
-    "published": "2026-12-11"
+    "version": "0.26.0",
+    "url": "https://github.com/Tesseract-Tools/akar/releases/download/win-0.26.0/Akar-Setup-0.26.0.exe",
+    "size": 66070087,
+    "sha256": "cb3bf6af0b0dd26b9fd096d08c8edaace4b5139c5a15b0a11e661fbec4ceb665",
+    "notes": "Render Sun, Sky and Highlights sliders; dark sky and ground as a style; snapping, rotate and round corner fixes",
+    "published": "2026-12-18"
 }
