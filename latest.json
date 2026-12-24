@@ -1,8 +1,8 @@
 {
-    "version": "0.26.1",
-    "url": "https://github.com/Tesseract-Tools/akar/releases/download/win-0.26.1/Akar-Setup-0.26.1.exe",
-    "size": 66073736,
-    "sha256": "6b4cf159f82169b3b282c056e74a870a92fd113e64ecd71ba16a7c44efd40d11",
-    "notes": "Snapping with the red, green or blue axis locked: edges, guides and faces now snap too",
-    "published": "2026-12-23"
+    "version": "0.27.0",
+    "url": "https://github.com/Tesseract-Tools/akar/releases/download/win-0.27.0/Akar-Setup-0.27.0.exe",
+    "size": 66087047,
+    "sha256": "67eb8ca194c9d869390e7f68624d4d9ef3fa6a52a66404bd90fb74c5ec3f6a7b",
+    "notes": "All models and effort levels in the assistant, which now runs through Claude on this PC",
+    "published": "2026-12-24"
 }
